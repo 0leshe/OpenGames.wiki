@@ -1,0 +1,1 @@
+This is a wiki of OpenGames. Here i tell to you how to develop on my platform. Good luck to understand!

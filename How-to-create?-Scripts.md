@@ -1,0 +1,1 @@
+To create sripts go to "Scripts" menu and add script object. to edit your sctript click on path. Dont forget to save it and dont do same names of scripts, its can mess up all logick of constructor.

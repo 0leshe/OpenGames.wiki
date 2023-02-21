@@ -1,0 +1,3 @@
+To create a button you need to click "+" near the "Script" menu. After you need to choose a buuton. You can manage button parameters, at window called "Params". To make Button work you need script, from "Script" menu. To bind script, you need to enter name in "Scipt' option in parameters.
+To make Image you need to load it to project from "Storage' menu. Then you create image object in "Screen" menu and in prarmeter named iamge you enter name of "Storage" object that contains image.
+Like that you can create all elemets we have. I dont tell about X, Y, Width and another arameters, because its abveulse what its means.

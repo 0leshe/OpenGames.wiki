@@ -1,0 +1,1 @@
+Sctorage contains files, image localization and another data. To load it you need to add storage object and you choose what file you need to add.

@@ -6,3 +6,5 @@ game.storage -- contaions information about files what game have.
 game.scripts -- contaions information about scripts what game have.
 
 scriptpath -- path of game. Like to say execute we write: "system.execute(scriptpath..'/Scripts/Sript.lua')"
+
+Dont forget to call draw() function after changing somthing what associated with the screen object. Its will update screen. Its not good solution i know, but its enought for now.

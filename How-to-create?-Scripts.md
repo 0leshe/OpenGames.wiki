@@ -14,4 +14,4 @@ Load existed file:
 
 To edit your sctript click on path. Dont forget to save it.
 
-*Dont do same names of scripts, its can mess up all constructor logick.*
+*Dont do same names of scripts, its can mess up all constructor logic.*

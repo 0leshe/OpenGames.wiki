@@ -12,6 +12,6 @@ Load existed file:
 
 ![image](https://user-images.githubusercontent.com/125771937/227909503-f9845d5c-a219-4b15-8dd3-8cd40617750b.png)
 
-To edit your sctript click on path. Dont forget to save it.
+You can load only file wich extension is '.lua' or ''. To edit your sctript click on path. Dont forget to save it.
 
 *Dont do same names of scripts, its can mess up all constructor logic.*

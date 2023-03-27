@@ -10,4 +10,4 @@ Choose path to your file.
 
 And here it is!
 
-![image](https://user-images.githubusercontent.com/125771937/227908288-cfb134b1-36ee-4de8-a3b4-0fc1d6c0475f.png)
+![image](https://user-images.githubusercontent.com/125771937/227915574-413590c6-f714-4bd0-99b4-c332b9760edb.png)

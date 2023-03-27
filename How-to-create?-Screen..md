@@ -1,3 +1,11 @@
-To create a button you need to click "+" near the "Script" menu. After you need to choose a buuton. You can manage button parameters, at window called "Params". To make Button work you need script, from "Script" menu. To bind script, you need to enter name in "Scipt' option in parameters.
-To make Image you need to load it to project from "Storage' menu. Then you create image object in "Screen" menu and in prarmeter named iamge you enter name of "Storage" object that contains image.
-Like that you can create all elemets we have. I dont tell about X, Y, Width and another arameters, because its abveulse what its means.
+To create a gui elements you need to click "+" near the "Script" menu.
+
+Here we have all object what we can place on our window. For example lets choose button.
+
+![image](https://user-images.githubusercontent.com/125771937/227910095-1b054986-9cb4-419f-9886-9814d804e120.png)
+
+And here is our button.
+
+![image](https://user-images.githubusercontent.com/125771937/227911301-59234c89-9948-4ac8-ada1-ad2fc803c632.png)
+
+At left panel called "Params" we can change X, Y, Width, Height and another numbers of our object. OnTouch is name of script, wich will be called if we press button.

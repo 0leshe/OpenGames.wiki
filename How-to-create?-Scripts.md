@@ -15,3 +15,5 @@ Load existed file:
 You can load only file wich extension is '.lua' or ''. To edit your sctript click on path. Dont forget to save it.
 
 *Dont do same names of scripts, its can mess up all constructor logic.*
+
+Index of our object will be fisrt argument. game.screen[...] is object who called this script.

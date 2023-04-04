@@ -9,3 +9,6 @@ And here is our button.
 ![image](https://user-images.githubusercontent.com/125771937/227911301-59234c89-9948-4ac8-ada1-ad2fc803c632.png)
 
 At left panel called "Params" we can change X, Y, Width, Height and another numbers of our object. OnTouch is name of script, wich will be called if we press button.
+
+Nuance:
+Only button can be transparent and only background.

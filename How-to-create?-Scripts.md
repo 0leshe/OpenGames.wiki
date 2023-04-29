@@ -1,6 +1,6 @@
-To create sript go to "Scripts". 
+To create script go to "Scripts". 
 
-You can choose, upload existed file or create new. If you choose existed its load its like new, but choanges path to your. It also will be exported with all project.
+You can choose, upload existed file or create new. If you choose existed its load like its new, but changes path to yours. It also will be exported with all project.
 
 ![image](https://user-images.githubusercontent.com/125771937/227909294-c701800c-9321-4aa1-b7eb-9ef7fcb818ea.png)
 

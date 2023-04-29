@@ -5,6 +5,6 @@ We have folder named Assets. Here we storage all files needed game to wrok, like
 
 We have another folder named Localization. Tells about him self.
 
-We have folder named Scripts. There we storage all scripts, if you touch the button, its run cript from that folder.
+We have folder named Scripts. There we storage all scripts, if you touch the button, its run script from that folder.
 
 That's all!

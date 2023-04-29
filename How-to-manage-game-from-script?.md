@@ -11,4 +11,6 @@ game.scripts -- contaions information about scripts what game have.
 
 gamepath -- path of game. Like to say execute we write: "system.execute(gamepath..'/Scripts/Sript.lua')"
 
+When script calls, first arg will be index of our object (who called script) in game.screen table.
+
 Dont forget to call draw() function after changing somthing what associated with the screen object.

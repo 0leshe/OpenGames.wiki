@@ -2,9 +2,9 @@ Localization is very cursed to make, but its works!
 To make text ready for localization its need to contain "{loc}" or "{localization}". At thispoint he will find in localization table element named same way as we named our obect. Like:
 
 `game.screen[1] = {name='testtext',type='text',x=1,y=1,text'{loc}',visible = true,color = 0xFFFFFF}
-game.localization['testtext'} = 'Test'`
+game.localization['testtext'] = 'Test'`
 
-Lets text our text and button "{loc}"
+Lets change our text in Text and Button on "{loc}"
 
 ![{loc} at elements](https://i.ibb.co/mhCM23v/image.png)
 

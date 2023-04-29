@@ -1,4 +1,4 @@
-To create a gui elements you need to click "+" near the "Script" menu.
+To create a gui elements you need to click "+" near the "Screen" menu.
 
 Here we have all object what we can place on our window. For example lets choose button.
 

@@ -15,5 +15,3 @@ Localization file:
 After we export project we can see how it works:
 
 ![{loc} elemenets at export](https://i.ibb.co/BBWjNwJ/image.png)
-
-Game will load localization by it self, you can change localization on the way.

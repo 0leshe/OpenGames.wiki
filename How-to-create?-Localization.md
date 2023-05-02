@@ -1,5 +1,5 @@
 Localization is very cursed to make, but its works!
-To make text ready for localization need to contain "{loc}" or "{localization}". He will find in localization table element named same way as we named our obect. Like:
+To make text ready for localization text need be "{loc}" or "{localization}". He will find in localization table element named same way as we named our obect. Like:
 
 `game.screen[1] = {name='testtext',type='text',x=1,y=1,text'{loc}',visible = true,color = 0xFFFFFF}
 game.localization['testtext'] = 'Test'`
